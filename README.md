@@ -26,12 +26,13 @@ A compact air quality monitor which tells me when to open the window, it measure
 
 ## BOM
 
-|  |  |
-|:---|:---|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+|Item|Quantity|Total Price|Link|
+| - | - | - | - |
+|SCD40|1|18\.31 $|https://de.aliexpress.com/item/1005009897956849.html|
+|0\.96 Display|1|2\.58 $|https://de.aliexpress.com/item/32233342471.html|
+|ESP32 C3|1|3\.20 $|https://de.aliexpress.com/item/1005007479144456.html|
+|PCB|1|11\.43 $|ttps://jlcpcb.com/|
+|Total||35\.52 $||
 
 ## Tools
 
