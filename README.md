@@ -54,6 +54,8 @@ A compact air quality monitor which tells me when to open the window, it measure
 
 ## Case
 
+https://cad.onshape.com/documents/07b841c45d9f1bf08a7e776d/w/510ad6007644d7df82c72374/e/ffcb9bb85cf861b1b03cc073
+
 <img width="405" height="572" alt="Screenshot 2026-11-29 173931" src="https://github.com/user-attachments/assets/f4540dae-83be-4624-bc9f-8e783230b6ea" />
 
 <img width="461" height="385" alt="Screenshot 2026-11-29 173956" src="https://github.com/user-attachments/assets/d6018f62-0353-4be6-b171-9cb39b7a79e3" />
