@@ -19,10 +19,10 @@ A compact air quality monitor which tells me when to open the window, it measure
 
 | C02 ppm | Status |
 |:---|:---|
-| < 800 | Good! |
-| 800 - 1000 | Ventilate soon |
-| 1000 - 1400 | Ventilate |
-| > 1400 | OPEN THE WINDOW! |
+| < 800 | Feeling Fresh? (Good) |
+| < 1000 | All Good |
+| < 1400 | Ventilate! |
+| < 2000 | OPEN THE WINDOW! |
 
 ## BOM
 
