@@ -42,14 +42,13 @@ A compact air quality monitor which tells me when to open the window, it measure
 
 ## Schematic
 
-<img width="724" height="468" alt="Screenshot 2026-11-18 143506" src="https://github.com/user-attachments/assets/0c7b3d66-8746-4bcf-bd7c-97ab6a4691ff" />
+<img width="504" height="385" alt="Screenshot 2026-12-07 163116" src="https://github.com/user-attachments/assets/1debd5dc-9b53-4fd1-a1f5-45b92d931b58" />
 
 ## PCB
 
-<img width="432" height="497" alt="Screenshot 2026-12-07 160310" src="https://github.com/user-attachments/assets/e4efcb81-5089-49e6-b19f-e6f81f5ecc83" />
-<img width="465" height="537" alt="Screenshot 2026-12-07 160258" src="https://github.com/user-attachments/assets/76ba0895-1a69-48b6-95c4-4c5d19f94f4f" />
-<img width="375" height="631" alt="Screenshot 2026-12-07 160246" src="https://github.com/user-attachments/assets/1650df8d-6d07-4190-bf32-35dae9d5bfe9" />
-
+<img width="489" height="570" alt="Screenshot 2026-12-07 163042" src="https://github.com/user-attachments/assets/acbf3d03-bd83-4bc2-9b9d-e83f2e3da655" />
+<img width="512" height="645" alt="Screenshot 2026-12-07 163052" src="https://github.com/user-attachments/assets/2922630b-8d6d-44d6-80c3-8df76ded0f31" />
+<img width="592" height="687" alt="Screenshot 2026-12-07 163103" src="https://github.com/user-attachments/assets/29a9034a-0037-47c1-8833-b3d415c88301" />
 
 ## Case
 
