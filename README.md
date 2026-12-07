@@ -46,11 +46,10 @@ A compact air quality monitor which tells me when to open the window, it measure
 
 ## PCB
 
-<img width="535" height="798" alt="image" src="https://github.com/user-attachments/assets/1390c026-66a5-4650-8853-b8313b396c1a" />
+<img width="432" height="497" alt="Screenshot 2026-12-07 160310" src="https://github.com/user-attachments/assets/e4efcb81-5089-49e6-b19f-e6f81f5ecc83" />
+<img width="465" height="537" alt="Screenshot 2026-12-07 160258" src="https://github.com/user-attachments/assets/76ba0895-1a69-48b6-95c4-4c5d19f94f4f" />
+<img width="375" height="631" alt="Screenshot 2026-12-07 160246" src="https://github.com/user-attachments/assets/1650df8d-6d07-4190-bf32-35dae9d5bfe9" />
 
-<img width="479" height="568" alt="image" src="https://github.com/user-attachments/assets/a0e470ca-fb29-4872-8924-09a1e040f8c5" />
-
-<img width="479" height="568" alt="image" src="https://github.com/user-attachments/assets/32a9b501-9ed3-47b5-bb5f-bf4ebc7840cb" />
 
 ## Case
 
