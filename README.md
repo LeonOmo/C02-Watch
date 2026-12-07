@@ -60,6 +60,7 @@ https://cad.onshape.com/documents/07b841c45d9f1bf08a7e776d/w/510ad6007644d7df82c
 
 <img width="461" height="385" alt="Screenshot 2026-11-29 173956" src="https://github.com/user-attachments/assets/d6018f62-0353-4be6-b171-9cb39b7a79e3" />
 
+<img width="512" height="486" alt="image" src="https://github.com/user-attachments/assets/36834bfb-56fe-48ab-8ca9-2800a11ad4fa" />
 
 ## Firmware
 
